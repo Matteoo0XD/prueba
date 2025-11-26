@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+:root¨{
+    --fondo1: white;
+    --fondo2: rgb(236, 14, 14);
+    --tipografia-principal:arial;
+
+}
+
+header, main, footer, aside, section, article {
+    border:1px solid black ;
+    display:flex ;
+    justify-content:center ;
+    align-items:center ;
+
+}
+
+
+
+head, footer{
+    height: 10vh;
+    background-color: var(--fondo2);
+    font-family: var(--tipografia-principal);
+
+}
+
+main{
+    display: flex;
+    gap: 10px;
+    margin: 15px;
+    padding: 10px;
+    height: 60vh;
+
+}
+
+aside{
+    flex-basis: 20%;
+    height: 60vh;
+}
+
+.film-container{
+    flex-basis: 60%;
+    height: 60vh;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+       
+    
+}
+
+article{
+    width: 100%;
+    height: 100%;
+}
